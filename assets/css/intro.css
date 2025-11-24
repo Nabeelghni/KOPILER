@@ -1,0 +1,55 @@
+body.intro-body {
+    margin: 0;
+    background: #000;
+    min-height: 100vh;
+    font-family: 'Poppins', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #fff;
+}
+
+.intro-wrapper {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: #000;
+}
+
+.intro-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9);
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+.intro-wrapper.video-visible .intro-video {
+    opacity: 1;
+}
+
+.intro-fader {
+    position: absolute;
+    inset: 0;
+    background: #000;
+    pointer-events: none;
+    transition: opacity 1s ease;
+}
+
+.intro-fader-start {
+    opacity: 1;
+}
+
+.intro-wrapper.video-visible .intro-fader-start {
+    opacity: 0;
+}
+
+.intro-fader-end {
+    opacity: 0;
+    transition-duration: 0.8s;
+}
+
+.intro-wrapper.closing .intro-fader-end {
+    opacity: 1;
+}
+

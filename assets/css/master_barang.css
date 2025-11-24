@@ -1,0 +1,156 @@
+.master-barang-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.barang-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.barang-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.barang-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    border-color: #e0e0e0;
+}
+
+.barang-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #fafafa;
+    position: relative;
+}
+
+.barang-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.02) 100%);
+    pointer-events: none;
+}
+
+.barang-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.barang-card:hover .barang-image img {
+    transform: scale(1.05);
+}
+
+.barang-info {
+    padding: 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.barang-info h4 {
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+.barang-harga {
+    color: #d89b40;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.barang-deskripsi {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.barang-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.foto-preview {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 12px;
+    text-align: center;
+    border: 1.5px dashed #e0e0e0;
+}
+
+.foto-preview img {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.current-foto {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.current-foto p {
+    margin-bottom: 12px;
+    color: #666;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.current-foto img {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 20px;
+    color: #999;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px dashed #e0e0e0;
+}
+
+.empty-state a {
+    color: #d89b40;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.empty-state a:hover {
+    color: #c58935;
+    text-decoration: underline;
+}

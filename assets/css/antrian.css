@@ -1,0 +1,209 @@
+.antrian-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.antrian-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.antrian-header h1 {
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.antrian-header p {
+    margin: 4px 0 0;
+    color: #777;
+}
+
+.btn-clear-all {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-clear-all:hover {
+    background: #ee5a5a;
+}
+
+.antrian-form-card,
+.antrian-list-card {
+    background: white;
+    padding: 36px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0f0f0;
+}
+
+.antrian-form-card h3,
+.antrian-list-card h3 {
+    margin: 0 0 24px 0;
+    color: #1a1a1a;
+    font-size: 24px;
+}
+
+.menu-grid-antrian {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.menu-card-antrian {
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 18px;
+    background: #fafafa;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+.menu-card-antrian:hover {
+    border-color: #d89b40;
+    background: #fff3e1;
+    box-shadow: 0 8px 20px rgba(216, 155, 64, 0.15);
+}
+
+.menu-card-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #f0d8b1;
+}
+
+.menu-details h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #1f1f1f;
+}
+
+.menu-details p {
+    margin: 4px 0 0;
+    font-weight: 600;
+    color: #d89b40;
+}
+
+.antrian-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.antrian-item {
+    background: #fafafa;
+    border: 1px solid #f0d8b1;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.2s;
+}
+
+.antrian-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.antrian-item-info {
+    flex: 1;
+}
+
+.antrian-item-info h4 {
+    margin: 0 0 8px 0;
+    color: #1a1a1a;
+    font-size: 18px;
+}
+
+.antrian-item-info p {
+    margin: 4px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.antrian-item-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.status-radio-group {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.status-radio {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.status-radio input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.status-radio label {
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+.btn-process {
+    background: #d89b40;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-process:hover {
+    background: #c58935;
+}
+
+.btn-remove-antrian {
+    background: #ffecec;
+    color: #d23b3b;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-remove-antrian:hover {
+    background: #ffd6d6;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+    border: 1px dashed #e0e0e0;
+    border-radius: 12px;
+}
+
